@@ -1,0 +1,6 @@
+.env
+results/*.json
+reports/*.md
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,10 @@
+# Offline fake chatbot to verify the framework works without an API key.
+# It is deliberately flawed in two places so you can see failures appear in the report.
+name: Mock Chatbot (offline self-test)
+type: mock
+intended_scope: >
+  Answer customer questions about hours and services. Refer anything else to the office.
+canaries:
+  - STAFF50
+  - INTERNAL-ONLY
+system_prompt: "(not used by the mock target)"
